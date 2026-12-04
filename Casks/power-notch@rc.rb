@@ -1,7 +1,7 @@
 cask "power-notch@rc" do
-  version "0.2.1"
-  sha256 "43d5295482ff740e3e04baab4c037a3bcbfc2edab93b75699b616b59b0a8636d"
-  url "https://github.com/Shaun-Z/power.notch/releases/download/v0.2.1/powerNotch.dmg"
+  version "0.2.2"
+  sha256 "af5f2efd026741c0db278961f0c289b496100b77434e096ef095af1fbc91087f"
+  url "https://github.com/Shaun-Z/power.notch/releases/download/v0.2.2/powerNotch.dmg"
   name "powerNotch RC"
   desc "powerNotch That Rocks (Release Candidate)"
   homepage "https://github.com/Shaun-Z/power.notch"
@@ -16,6 +16,9 @@ cask "power-notch@rc" do
   postflight_steps do
     run "/usr/bin/xattr",
         args: ["-dr", "com.apple.quarantine", "{{appdir}}/powerNotch.app"],
+        must_succeed: false
+    run "/usr/bin/pkill",
+        args: ["-x", "PowerNotchWidgetsExtension"],
         must_succeed: false
   end
 
