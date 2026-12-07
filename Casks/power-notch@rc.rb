@@ -1,7 +1,7 @@
 cask "power-notch@rc" do
-  version "0.2.3"
-  sha256 "0e9754193dedb5aa74ad706c369af3e21499d16cd243cb51c42b3980ce755f59"
-  url "https://github.com/Shaun-Z/power.notch/releases/download/v0.2.3/powerNotch.dmg"
+  version "0.2.4"
+  sha256 "ccc98bdc0084f60371a388e7d40a4d5345f895c714db9b4b9b2630d1f315b6dc"
+  url "https://github.com/Shaun-Z/power.notch/releases/download/v0.2.4/powerNotch.dmg"
   name "powerNotch RC"
   desc "powerNotch That Rocks (Release Candidate)"
   homepage "https://github.com/Shaun-Z/power.notch"
